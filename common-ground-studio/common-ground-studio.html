@@ -1,0 +1,341 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1" />
+    <title>Common Ground Studio | Interiors with intention</title>
+    <link rel="preconnect" href="https://fonts.googleapis.com" />
+    <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+    <link
+      href="https://fonts.googleapis.com/css2?family=DM+Mono&family=Manrope:wght@400;500;600;700&family=Newsreader:opsz,ital,wght@6..72,400;6..72,500;6..72,600;6..72,400&display=swap"
+      rel="stylesheet"
+    />
+    <link rel="stylesheet" href="common-ground-studio.css" />
+  </head>
+  <body>
+    <header>
+      <div class="wrap nav">
+        <a class="brand" href="#top">COMMON<br />GROUND <i>STUDIO</i></a
+        ><button class="toggle" aria-expanded="false">Menu</button>
+        <nav>
+          <a href="#work">Work</a><a href="#services">Services</a
+          ><a href="#process">Process</a
+          ><a class="cta" href="#contact">Start a project ↗</a>
+        </nav>
+      </div>
+    </header>
+    <main id="top">
+      <section class="hero">
+        <div class="wrap hero-grid">
+          <div>
+            <p class="eyebrow">Interior architecture · Lagos + beyond</p>
+            <h1>Spaces that<br /><em>make room for life.</em></h1>
+            <p>
+              Common Ground shapes residential and hospitality interiors around
+              how people actually want to live, work, and gather.
+            </p>
+            <a class="button dark" href="#work">Explore selected work ↓</a>
+          </div>
+          <div class="hero-media">
+            <div class="image hero-image">
+              <img src="image/calm.jpg" alt="Calm contemporary living space" />
+              <div class="placeholder">
+                <b>HERO INTERIOR IMAGE</b
+                ><small>Feature interior or architecture</small>
+              </div>
+            </div>
+            <div class="hero-meta">
+              <span>01 / 06</span>
+              <p>Home in<br />Parkview</p>
+              <a href="#work">View project ↗</a>
+            </div>
+          </div>
+        </div>
+      </section>
+      <section class="manifesto">
+        <div class="wrap">
+          <p>
+            We believe a well designed room should be felt before it is
+            explained. It should hold its purpose quietly, and leave enough room
+            for the people inside it.
+          </p>
+          <span>CGS / Est. 2019</span>
+        </div>
+      </section>
+      <section id="work" class="section work">
+        <div class="wrap">
+          <div class="work-top">
+            <div>
+              <p class="eyebrow">Selected work</p>
+              <h2>Rooms with a<br />point of view.</h2>
+            </div>
+            <div class="filters" role="tablist">
+              <button class="filter active" data-filter="all">All work</button
+              ><button class="filter" data-filter="residential">
+                Residential</button
+              ><button class="filter" data-filter="hospitality">
+                Hospitality</button
+              ><button class="filter" data-filter="workspace">Workspace</button>
+            </div>
+          </div>
+          <div class="projects">
+            <button
+              class="project tall"
+              data-project="parkview"
+              data-category="residential"
+            >
+              <div class="image">
+                <img src="image/Parkview Residence.jpg" alt="Parkview home interior" />
+                <div class="placeholder">
+                  <b>PROJECT IMAGE</b><small>Parkview residence</small>
+                </div>
+              </div>
+              <span>01</span><strong>Home in Parkview</strong
+              ><em>Residential · 2025</em></button
+            ><button
+              class="project"
+              data-project="wilde"
+              data-category="hospitality"
+            >
+              <div class="image">
+                <img src="image/wilde.jpg" alt="Wilde House restaurant interior" />
+                <div class="placeholder">
+                  <b>PROJECT IMAGE</b><small>Hospitality interior</small>
+                </div>
+              </div>
+              <span>02</span><strong>Wilde House</strong
+              ><em>Hospitality · 2024</em></button
+            ><button
+              class="project"
+              data-project="west"
+              data-category="workspace"
+            >
+              <div class="image">
+                <img src="image/westside.jpg" alt="Westside office interior" />
+                <div class="placeholder">
+                  <b>PROJECT IMAGE</b><small>Workspace interior</small>
+                </div>
+              </div>
+              <span>03</span><strong>Westside Offices</strong
+              ><em>Workspace · 2024</em></button
+            ><button
+              class="project wide"
+              data-project="shore"
+              data-category="residential"
+            >
+              <div class="image">
+                <img src="image/shoreline.jpg" alt="Shoreline apartment interior" />
+                <div class="placeholder">
+                  <b>PROJECT IMAGE</b><small>Apartment interior</small>
+                </div>
+              </div>
+              <span>04</span><strong>Shoreline Apartment</strong
+              ><em>Residential · 2023</em>
+            </button>
+          </div>
+        </div>
+      </section>
+      <section class="case-study">
+        <div class="wrap case-grid">
+          <div>
+            <p class="eyebrow pale">A closer look</p>
+            <h2>Before, then<br /><em>considered.</em></h2>
+            <p>
+              Small changes in light, storage, material, and proportion can
+              change the way a whole home feels.
+            </p>
+            <div class="case-detail">
+              <span>Home in Parkview</span><span>Full renovation</span
+              ><span>420 sqm</span>
+            </div>
+          </div>
+          <div class="compare" aria-label="Before and after image comparison">
+            <div class="image">
+              <img src="image/after.jpg" alt="Interior before renovation" />
+              <div class="placeholder dark">
+                <b>BEFORE IMAGE</b><small>Original room</small>
+              </div>
+            </div>
+            <div class="after image" id="after-image">
+              <img src="image/before.jpg" alt="Interior after renovation" />
+              <div class="placeholder bright">
+                <b>AFTER IMAGE</b><small>Completed room</small>
+              </div>
+            </div>
+            <input
+              id="comparison"
+              type="range"
+              min="0"
+              max="100"
+              value="52"
+              aria-label="Reveal after image"
+            /><span class="before-label">Before</span
+            ><span class="after-label">After</span>
+          </div>
+        </div>
+      </section>
+      <section id="services" class="section services">
+        <div class="wrap">
+          <p class="eyebrow">What we do</p>
+          <div class="service-heading">
+            <h2>From first thought<br />to final detail.</h2>
+            <p>
+              We work across concept, spatial planning, material direction,
+              technical coordination, and styling.
+            </p>
+          </div>
+          <div class="service-list">
+            <article>
+              <span>01</span>
+              <h3>Interior architecture</h3>
+              <p>
+                Space planning, joinery, lighting, finishes, and design
+                documentation for renovations and new homes.
+              </p>
+            </article>
+            <article>
+              <span>02</span>
+              <h3>Residential interiors</h3>
+              <p>
+                Complete room and whole home design that reflects a life well
+                lived, not a passing trend.
+              </p>
+            </article>
+            <article>
+              <span>03</span>
+              <h3>Hospitality &amp; workplace</h3>
+              <p>
+                Intentional experiences for restaurants, stores, studios, and
+                teams who care how people feel in their space.
+              </p>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="process" class="process">
+        <div class="wrap">
+          <div>
+            <p class="eyebrow pale">Our process</p>
+            <h2>Clear enough<br />to enjoy the journey.</h2>
+          </div>
+          <ol>
+            <li>
+              <span>01</span>
+              <div>
+                <h3>Discover</h3>
+                <p>
+                  We talk about the building, your rituals, the brief, and what
+                  success looks like.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>02</span>
+              <div>
+                <h3>Design</h3>
+                <p>
+                  We develop a complete direction and resolve the practical
+                  decisions that make it work.
+                </p>
+              </div>
+            </li>
+            <li>
+              <span>03</span>
+              <div>
+                <h3>Deliver</h3>
+                <p>
+                  We coordinate details, answer questions, and bring the
+                  finished space into focus.
+                </p>
+              </div>
+            </li>
+          </ol>
+        </div>
+      </section>
+      <section class="journal">
+        <div class="wrap">
+          <p class="eyebrow">Studio notes</p>
+          <div class="notes">
+            <article>
+              <span>Materials</span>
+              <h3>Why texture is often more important than colour.</h3>
+              <a href="#contact">Read note ↗</a>
+            </article>
+            <article>
+              <span>Process</span>
+              <h3>What to prepare before your first interior consultation.</h3>
+              <a href="#contact">Read note ↗</a>
+            </article>
+            <article>
+              <span>Living</span>
+              <h3>Five ways to make a compact room work harder.</h3>
+              <a href="#contact">Read note ↗</a>
+            </article>
+          </div>
+        </div>
+      </section>
+      <section id="contact" class="contact">
+        <div class="wrap contact-grid">
+          <div>
+            <p class="eyebrow pale">New projects</p>
+            <h2>Tell us what<br /><em>you are imagining.</em></h2>
+            <p>
+              We take on a limited number of projects each season. Start with
+              the essentials and we will let you know how we can help.
+            </p>
+          </div>
+          <form id="contact-form">
+            <div class="fields">
+              <label>Your name<input name="name" required /></label
+              ><label
+                >Email address<input
+                  name="email"
+                  type="email"
+                  required /></label
+              ><label
+                >Project type<select name="type">
+                  <option>Residential interior</option>
+                  <option>Hospitality project</option>
+                  <option>Workspace</option>
+                  <option>Not sure yet</option>
+                </select></label
+              ><label>Location<input name="location" required /></label
+              ><label class="wide"
+                >Tell us a little about it<textarea
+                  name="brief"
+                  rows="4"
+                  placeholder="Scope, approximate size, timing, and what matters most..."
+                ></textarea>
+              </label>
+            </div>
+            <button class="button lime full" type="submit">
+              Request a consultation ↗
+            </button>
+            <p id="form-message" role="status"></p>
+          </form>
+        </div>
+      </section>
+    </main>
+    <aside class="drawer" aria-hidden="true">
+      <button class="close" aria-label="Close project preview">×</button>
+      <p class="eyebrow">Project preview</p>
+      <h2 id="drawer-title">Home in Parkview</h2>
+      <p id="drawer-copy"></p>
+      <div class="drawer-facts" id="drawer-facts"></div>
+      <a href="#contact" class="button dark close-link"
+        >Discuss a similar project ↗</a
+      >
+    </aside>
+    <div class="overlay"></div>
+    <footer>
+      <div class="wrap footer">
+        <a class="brand" href="#top">COMMON<br />GROUND <i>STUDIO</i></a>
+        <p>
+          © <span id="year"></span> Common Ground Studio. Concept by NEXCRAFT.
+        </p>
+        <a href="#top">Back to top ↑</a>
+      </div>
+    </footer>
+    <script src="common-ground-studio.js"></script>
+  </body>
+</html>
